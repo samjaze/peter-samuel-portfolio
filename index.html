@@ -9,6 +9,35 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  
+<style>
+  .portfolio-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+    margin-top: 32px;
+  }
+
+  .portfolio-item {
+    overflow: hidden;
+    border: 1px solid rgba(213,183,122,.25);
+    border-radius: 16px;
+    background: #fff;
+  }
+
+  .portfolio-item img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .portfolio-item h3 {
+    font-size: 1rem;
+    margin: 15px 16px 17px;
+  }
+</style>
+
 </head>
 <body>
   <header class="topbar">
@@ -49,6 +78,39 @@
         <article><span>04</span><h3>AI & Digital Learning</h3><p>Helping young people understand productive, practical uses of AI tools and the internet.</p><small>The AI Place</small></article>
       </div>
     </section>
+
+<section class="section" id="portfolio">
+  <p class="eyebrow">03 / SELECTED WORK</p>
+  <h2>My creative <em>portfolio.</em></h2>
+  <p class="body-copy">A selection of my creative work across design, events, branding, digital projects and photography.</p>
+
+  <div class="portfolio-gallery">
+    <article class="portfolio-item">
+      <img src="Graphic%20Design%20Portfolio%20Showcase.png" alt="Graphic design portfolio">
+      <h3>Graphic Designs & Flyers</h3>
+    </article>
+    <article class="portfolio-item">
+      <img src="Church%20%26%20Event%20Design%20Portfolio.png" alt="Church and event designs">
+      <h3>Church & Event Designs</h3>
+    </article>
+    <article class="portfolio-item">
+      <img src="Food%20%26%20Promotional%20Design%20Portfolio.png" alt="Food promotional designs">
+      <h3>Food & Promotional Designs</h3>
+    </article>
+    <article class="portfolio-item">
+      <img src="Modern%20Digital%20Portfolio%20Showcase.png" alt="Digital projects">
+      <h3>Website & Digital Projects</h3>
+    </article>
+    <article class="portfolio-item">
+      <img src="Photography%20%26%20Creative%20Work%20Portfolio.png" alt="Photography and creative work">
+      <h3>Photography & Creative Work</h3>
+    </article>
+    <article class="portfolio-item">
+      <img src="MK%20Global%20Product%20Showcase.png" alt="Product branding showcase">
+      <h3>Product & Brand Promotions</h3>
+    </article>
+  </div>
+</section>
 
     <section class="section feature" id="work">
       <p class="eyebrow">03 / INITIATIVE</p>
